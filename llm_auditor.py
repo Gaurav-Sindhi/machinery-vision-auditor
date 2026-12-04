@@ -15,7 +15,7 @@ from groq import BadRequestError, Groq, RateLimitError
 from sentence_transformers import SentenceTransformer
 
 EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
-DEFAULT_LLM = "llama-3.3-70b-versatile"
+DEFAULT_LLM = "openai/gpt-oss-120b"
 IMAGES_PER_CHUNK = 3
 EPOCHS_PER_CHUNK = 5
 TOP_K = 6
@@ -44,8 +44,10 @@ SYSTEM_PROMPT = (
     "names, classes or epochs it contains.\n"
     "2. For any counting, area, size, confidence or class-balance question, "
     "call a tool instead of estimating from the context.\n"
-    "3. If neither the context nor a tool gives the answer, say so.\n"
-    "4. Be short: findings first, then one or two recommendations."
+    "3. For questions about training results (best epoch, early stopping, "
+    "accuracy, weakest class), call get_training_summary.\n"
+    "4. If neither the context nor a tool gives the answer, say so.\n"
+    "5. Be short: findings first, then one or two recommendations."
 )
 
 TOOL_SCHEMAS = [
@@ -81,6 +83,17 @@ TOOL_SCHEMAS = [
             "name": "class_distribution",
             "description": "Count boxes and images per class from the COCO JSON "
                            "and measure class imbalance.",
+            "parameters": {"type": "object", "properties": {}},
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "get_training_summary",
+            "description": "Return the final training report: best epoch, best "
+                           "validation loss, whether early stopping triggered, "
+                           "per-class validation accuracy and IoU, and the "
+                           "confusion matrix.",
             "parameters": {"type": "object", "properties": {}},
         },
     },
@@ -254,7 +267,8 @@ class VectorStore:
 
 
 class DatasetTools:
-    def __init__(self, coco):
+    def __init__(self, coco, summary=None):
+        self.summary = summary
         self.images = {image["id"]: image for image in coco["images"]}
         self.names = {c["id"]: c["name"] for c in coco["categories"]}
         self.annotations = coco["annotations"]
@@ -262,6 +276,7 @@ class DatasetTools:
             "find_small_boxes": self.find_small_boxes,
             "class_distribution": self.class_distribution,
             "find_low_confidence_boxes": self.find_low_confidence_boxes,
+            "get_training_summary": self.get_training_summary,
         }
 
     def box_record(self, annotation):
@@ -334,6 +349,19 @@ class DatasetTools:
             "flagged_per_class": dict(Counter(r["class"] for r in flagged)),
             "lowest_scores": flagged[:int(limit)],
         }
+
+    def get_training_summary(self):
+        if self.summary is None:
+            return {"error": "training_summary.json not found, run train.py first"}
+        report = {key: value for key, value in self.summary.items()
+                  if key != "settings"}
+        per_class = self.summary["per_class"]
+        scored = {name: info["accuracy"] for name, info in per_class.items()
+                  if info["accuracy"] is not None}
+        if scored:
+            report["weakest_class_by_accuracy"] = min(scored, key=scored.get)
+            report["strongest_class_by_accuracy"] = max(scored, key=scored.get)
+        return report
 
     def run(self, name, arguments):
         if name not in self.registry:
@@ -451,7 +479,10 @@ def main():
     store = VectorStore()
     store.add(chunks)
     print(f"indexed {len(chunks)} chunks into FAISS | LLM: {model}")
-    auditor = Auditor(store, DatasetTools(coco), Groq(api_key=api_key), model)
+    summary_path = args.metrics_dir / "training_summary.json"
+    summary = load_json(summary_path) if summary_path.exists() else None
+    auditor = Auditor(store, DatasetTools(coco, summary), Groq(api_key=api_key),
+                      model)
 
     if args.demo or args.question:
         questions = DEMO_QUESTIONS if args.demo else [args.question]
