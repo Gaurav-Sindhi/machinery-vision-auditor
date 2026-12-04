@@ -3,6 +3,7 @@ import json
 import os
 import statistics
 import sys
+import time
 from collections import Counter, defaultdict
 from datetime import datetime
 from pathlib import Path
@@ -10,7 +11,7 @@ from pathlib import Path
 import faiss
 import numpy as np
 from dotenv import load_dotenv
-from groq import Groq
+from groq import BadRequestError, Groq, RateLimitError
 from sentence_transformers import SentenceTransformer
 
 EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
@@ -19,6 +20,8 @@ IMAGES_PER_CHUNK = 3
 EPOCHS_PER_CHUNK = 5
 TOP_K = 6
 MAX_TOOL_ROUNDS = 4
+MAX_API_RETRIES = 3
+RATE_LIMIT_WAIT_SECONDS = 20
 
 DEMO_QUESTIONS = [
     "Are there suspiciously small bounding boxes that could be labelling "
@@ -354,7 +357,18 @@ class Auditor:
         options = {"model": self.model, "messages": messages, "temperature": 0.1}
         if use_tools:
             options |= {"tools": TOOL_SCHEMAS, "tool_choice": "auto"}
-        return self.client.chat.completions.create(**options).choices[0].message
+        for attempt in range(MAX_API_RETRIES):
+            try:
+                return self.client.chat.completions.create(**options).choices[0].message
+            except RateLimitError:
+                wait = RATE_LIMIT_WAIT_SECONDS * (attempt + 1)
+                print(f"  Groq rate limit reached, waiting {wait}s")
+                time.sleep(wait)
+            except BadRequestError as error:
+                if attempt == MAX_API_RETRIES - 1:
+                    raise
+                print(f"  Groq rejected the request ({error.status_code}), retrying")
+        raise RuntimeError("Groq API kept failing after retries")
 
     def ask(self, question):
         hits = self.store.search(question, self.top_k)

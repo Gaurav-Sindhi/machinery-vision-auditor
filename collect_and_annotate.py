@@ -1,4 +1,5 @@
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -30,8 +31,12 @@ SEARCH_URL = (
 )
 USER_AGENT = "ConstructionMachineryDataset/1.0 (educational assignment)"
 MODEL_ID = "IDEA-Research/grounding-dino-tiny"
+DETECT_SHORT_SIDE = 512
+DETECT_LONG_SIDE = 768
 TARGET_WIDTH = 1280
 MIN_SIDE = 600
+MAX_FILE_MB = 15
+DOWNLOAD_TIMEOUT_MS = 20000
 MAX_OFFSET = 500
 REQUIRED_KEYS = {
     "root": ["info", "images", "annotations", "categories"],
@@ -48,6 +53,14 @@ def parse_dimensions(text):
     width = int(match.group(1).replace(",", ""))
     height = int(match.group(2).replace(",", ""))
     return width, height
+
+
+def parse_file_size_mb(text):
+    match = re.search(r"\(([\d.,]+)\s*(KB|MB|GB)\)", text or "")
+    if match is None:
+        return None
+    value = float(match.group(1).replace(",", ""))
+    return value * {"KB": 1 / 1024, "MB": 1, "GB": 1024}[match.group(2)]
 
 
 def large_thumbnail_url(src):
@@ -97,8 +110,11 @@ def find_candidates(page, query, limit, seen):
             size = parse_dimensions(row["info"])
             if size is not None and size[0] < TARGET_WIDTH:
                 continue
+            file_mb = parse_file_size_mb(row["info"])
+            if file_mb is not None and file_mb > MAX_FILE_MB:
+                continue
             url = large_thumbnail_url(row["src"])
-            if url is None or url in seen:
+            if url is None or url in seen or re.search(r"\.tiff?/", url, re.I):
                 continue
             seen.add(url)
             candidates.append({"url": url, "page": row["page"]})
@@ -107,53 +123,75 @@ def find_candidates(page, query, limit, seen):
 
 
 def download_image(request, url, path):
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            response = request.get(url, timeout=60000)
+            response = request.get(url, timeout=DOWNLOAD_TIMEOUT_MS)
         except PlaywrightError:
-            return False
+            return "timeout"
         if response.status == 429:
-            time.sleep(5 * (attempt + 1))
+            time.sleep(10 * (attempt + 1))
             continue
         if not response.ok:
-            return False
+            return f"HTTP {response.status}"
         buffer = np.frombuffer(response.body(), dtype=np.uint8)
         image = cv2.imdecode(buffer, cv2.IMREAD_COLOR)
-        if image is None or min(image.shape[:2]) < MIN_SIDE:
-            return False
+        if image is None:
+            return "not an image"
+        if min(image.shape[:2]) < MIN_SIDE:
+            return "too small"
         cv2.imwrite(str(path), image, [cv2.IMWRITE_JPEG_QUALITY, 95])
-        return True
-    return False
+        return "ok"
+    return "rate limited (429)"
 
 
-def scrape(image_dir, per_class, delay):
+def file_name_for(category, url):
+    digest = hashlib.sha1(url.encode("utf-8")).hexdigest()[:10]
+    return f"{category.replace(' ', '_')}_{digest}.jpg"
+
+
+def load_manifest(path):
+    if path.exists():
+        return json.loads(path.read_text())
+    return []
+
+
+def scrape(image_dir, manifest_path, per_class, delay, categories):
     image_dir.mkdir(parents=True, exist_ok=True)
-    manifest = []
-    seen = set()
+    manifest = load_manifest(manifest_path)
+    seen = {entry["image_url"] for entry in manifest}
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
         context = browser.new_context(user_agent=USER_AGENT)
         page = context.new_page()
-        for category in CATEGORIES:
+        for category in categories:
             query = SEARCH_TERMS[category]
-            candidates = find_candidates(page, query, per_class * 2, seen)
-            saved = 0
+            saved = sum(1 for entry in manifest if entry["search_term"] == query)
+            if saved >= per_class:
+                print(f"{category}: already have {saved} images")
+                continue
+            candidates = find_candidates(page, query, per_class * 3, set(seen))
             for candidate in candidates:
                 if saved >= per_class:
                     break
-                file_name = f"{category.replace(' ', '_')}_{saved:03d}.jpg"
-                path = image_dir / file_name
-                if not path.exists():
-                    if not download_image(context.request, candidate["url"], path):
-                        continue
-                    time.sleep(delay)
+                file_name = file_name_for(category, candidate["url"])
+                started = time.time()
+                status = download_image(context.request, candidate["url"],
+                                        image_dir / file_name)
+                seconds = time.time() - started
+                if status != "ok":
+                    print(f"  {category}: skipped ({status}, {seconds:.0f}s)")
+                    continue
+                saved += 1
+                seen.add(candidate["url"])
                 manifest.append({
                     "file_name": file_name,
                     "search_term": query,
                     "image_url": candidate["url"],
                     "source_page": candidate["page"],
                 })
-                saved += 1
+                manifest_path.write_text(json.dumps(manifest, indent=2))
+                print(f"  {category}: {saved}/{per_class} saved ({seconds:.1f}s)")
+                time.sleep(delay)
             print(f"{category}: saved {saved} images")
         browser.close()
     return manifest
@@ -161,35 +199,62 @@ def scrape(image_dir, per_class, delay):
 
 def load_detector(device):
     processor = AutoProcessor.from_pretrained(MODEL_ID)
+    processor.image_processor.size = {"shortest_edge": DETECT_SHORT_SIDE,
+                                      "longest_edge": DETECT_LONG_SIDE}
     model = AutoModelForZeroShotObjectDetection.from_pretrained(MODEL_ID)
     return processor, model.to(device).eval()
 
 
-def detect_objects(image, processor, model, device, box_threshold, text_threshold):
-    prompt = " . ".join(CATEGORIES) + " ."
-    inputs = processor(images=image, text=prompt, return_tensors="pt").to(device)
+def category_from_file(file_name):
+    for name in CATEGORIES:
+        if file_name.startswith(name.replace(" ", "_") + "_"):
+            return name
+    return None
+
+
+def build_prompt(names):
+    return " . ".join(names) + " ."
+
+
+def phrase_token_spans(tokenizer, input_ids, names):
+    ids = input_ids.tolist()
+    spans = []
+    for name in names:
+        piece = tokenizer(name, add_special_tokens=False)["input_ids"]
+        starts = [i for i in range(len(ids) - len(piece) + 1)
+                  if ids[i:i + len(piece)] == piece]
+        if not starts:
+            raise ValueError(f"class '{name}' not found in the prompt tokens")
+        spans.append((starts[0], starts[0] + len(piece)))
+    return spans
+
+
+def class_scores_per_box(token_probs, spans):
+    return torch.stack([token_probs[:, start:end].max(dim=1).values
+                        for start, end in spans], dim=1)
+
+
+def to_pixel_corners(boxes, width, height):
+    cx, cy, w, h = boxes.unbind(-1)
+    return torch.stack([(cx - w / 2) * width, (cy - h / 2) * height,
+                        (cx + w / 2) * width, (cy + h / 2) * height], dim=-1)
+
+
+def detect_objects(image, processor, model, device, box_threshold, names):
+    inputs = processor(images=image, text=build_prompt(names),
+                       return_tensors="pt").to(device)
     with torch.no_grad():
         outputs = model(**inputs)
-    result = processor.post_process_grounded_object_detection(
-        outputs,
-        inputs["input_ids"],
-        box_threshold,
-        text_threshold,
-        target_sizes=[(image.height, image.width)],
-    )[0]
-    return result["boxes"].cpu(), result["scores"].cpu(), result["labels"]
-
-
-def match_category(label):
-    label = label.strip().lower()
-    if label in CATEGORIES:
-        return CATEGORIES.index(label) + 1
-    hits = [
-        index + 1
-        for index, name in enumerate(CATEGORIES)
-        if label and (label in name or name in label)
-    ]
-    return hits[0] if len(hits) == 1 else None
+    token_probs = outputs.logits[0].sigmoid().cpu()
+    spans = phrase_token_spans(processor.tokenizer,
+                               inputs["input_ids"][0].cpu(), names)
+    scores, best = class_scores_per_box(token_probs, spans).max(dim=1)
+    keep = scores >= box_threshold
+    boxes = to_pixel_corners(outputs.pred_boxes[0].cpu()[keep],
+                             image.width, image.height)
+    category_ids = torch.tensor([CATEGORIES.index(names[i]) + 1
+                                 for i in best[keep].tolist()], dtype=torch.long)
+    return boxes, scores[keep], category_ids
 
 
 def clip_box(box, width, height):
@@ -199,31 +264,22 @@ def clip_box(box, width, height):
     return x1, y1, x2 - x1, y2 - y1
 
 
-def to_coco_boxes(boxes, scores, labels, size, iou_threshold):
+def to_coco_boxes(boxes, scores, category_ids, size, iou_threshold):
     width, height = size
-    kept_boxes, kept_scores, kept_ids = [], [], []
-    for box, score, label in zip(boxes, scores, labels):
-        category_id = match_category(label)
-        if category_id is None:
-            continue
-        kept_boxes.append(box)
-        kept_scores.append(float(score))
-        kept_ids.append(category_id)
-    if not kept_boxes:
+    if len(boxes) == 0:
         return []
-    stacked = torch.stack(kept_boxes)
-    keep = nms(stacked, torch.tensor(kept_scores), iou_threshold)
+    keep = nms(boxes, scores, iou_threshold)
     detections = []
     for index in keep.tolist():
-        x, y, w, h = clip_box(stacked[index].tolist(), width, height)
+        x, y, w, h = clip_box(boxes[index].tolist(), width, height)
         if w < 1 or h < 1:
             continue
         bbox = [round(x, 2), round(y, 2), round(w, 2), round(h, 2)]
         detections.append({
-            "category_id": kept_ids[index],
+            "category_id": int(category_ids[index]),
             "bbox": bbox,
             "area": round(bbox[2] * bbox[3], 2),
-            "score": round(kept_scores[index], 4),
+            "score": round(float(scores[index]), 4),
         })
     return detections
 
@@ -251,29 +307,31 @@ def empty_coco():
     }
 
 
-def annotate(data_dir, device, box_threshold, text_threshold, iou_threshold):
-    manifest = json.loads((data_dir / "scrape_manifest.json").read_text())
+def annotate(data_dir, device, box_threshold, iou_threshold, prompt_mode):
+    manifest = load_manifest(data_dir / "scrape_manifest.json")
+    sources = {entry["file_name"]: entry["source_page"] for entry in manifest}
+    files = sorted(path.name for path in (data_dir / "images").glob("*.jpg"))
     processor, model = load_detector(device)
     coco = empty_coco()
-    for position, entry in enumerate(manifest, start=1):
-        path = data_dir / "images" / entry["file_name"]
-        image = Image.open(path).convert("RGB")
+    for position, file_name in enumerate(files, start=1):
+        image = Image.open(data_dir / "images" / file_name).convert("RGB")
+        query = category_from_file(file_name)
+        names = [query] if prompt_mode == "query" and query else CATEGORIES
         boxes, scores, labels = detect_objects(
-            image, processor, model, device, box_threshold, text_threshold
+            image, processor, model, device, box_threshold, names
         )
         detections = to_coco_boxes(boxes, scores, labels, image.size, iou_threshold)
-        print(f"[{position}/{len(manifest)}] {entry['file_name']}: "
-              f"{len(detections)} boxes")
+        print(f"[{position}/{len(files)}] {file_name}: {len(detections)} boxes")
         if not detections:
             continue
         image_id = len(coco["images"]) + 1
         coco["images"].append({
             "id": image_id,
-            "file_name": entry["file_name"],
+            "file_name": file_name,
             "width": image.width,
             "height": image.height,
             "license": 1,
-            "source_url": entry["source_page"],
+            "source_url": sources.get(file_name, "unknown"),
         })
         for detection in detections:
             coco["annotations"].append({
@@ -344,7 +402,8 @@ def validate_coco(coco, image_dir):
 def save_previews(coco, image_dir, preview_dir, count=8):
     preview_dir.mkdir(parents=True, exist_ok=True)
     names = {category["id"]: category["name"] for category in coco["categories"]}
-    for image in coco["images"][:count]:
+    step = max(1, len(coco["images"]) // count)
+    for image in coco["images"][::step][:count]:
         picture = cv2.imread(str(image_dir / image["file_name"]))
         for annotation in coco["annotations"]:
             if annotation["image_id"] != image["id"]:
@@ -373,10 +432,13 @@ def parse_args():
                         default="all")
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
     parser.add_argument("--per-class", type=int, default=50)
+    parser.add_argument("--classes", nargs="+",
+                        choices=[name.replace(" ", "_") for name in CATEGORIES],
+                        default=[name.replace(" ", "_") for name in CATEGORIES])
     parser.add_argument("--delay", type=float, default=1.0)
     parser.add_argument("--device", default="cpu")
-    parser.add_argument("--box-threshold", type=float, default=0.35)
-    parser.add_argument("--text-threshold", type=float, default=0.25)
+    parser.add_argument("--box-threshold", type=float, default=0.30)
+    parser.add_argument("--prompt-mode", choices=["query", "all"], default="query")
     parser.add_argument("--iou-threshold", type=float, default=0.5)
     return parser.parse_args()
 
@@ -388,13 +450,14 @@ def main():
     coco_path = args.data_dir / "annotations.json"
 
     if args.stage in ("scrape", "all"):
-        manifest = scrape(image_dir, args.per_class, args.delay)
-        manifest_path.write_text(json.dumps(manifest, indent=2))
+        categories = [name.replace("_", " ") for name in args.classes]
+        manifest = scrape(image_dir, manifest_path, args.per_class, args.delay,
+                          categories)
         print(f"total images saved: {len(manifest)}")
 
     if args.stage in ("annotate", "all"):
         coco = annotate(args.data_dir, args.device, args.box_threshold,
-                        args.text_threshold, args.iou_threshold)
+                        args.iou_threshold, args.prompt_mode)
         coco_path.write_text(json.dumps(coco, indent=2))
         save_previews(coco, image_dir, args.data_dir / "previews")
 

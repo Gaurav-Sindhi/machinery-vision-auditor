@@ -284,7 +284,8 @@ def geometry_self_test(trials=300, size=IMAGE_SIZE, seed=0):
 def save_augmentation_grid(coco_path, image_dir, out_path, count=6, seed=7):
     coco = load_coco(coco_path)
     train_ids, _ = split_image_ids(coco)
-    dataset = MachineryDataset(coco_path, image_dir, train_ids[:count],
+    step = max(1, len(train_ids) // count)
+    dataset = MachineryDataset(coco_path, image_dir, train_ids[::step][:count],
                                mean=[0.5] * 3, std=[0.5] * 3,
                                augment=True, seed=seed)
     tiles = []
