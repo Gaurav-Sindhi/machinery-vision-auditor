@@ -1,0 +1,4353 @@
+{
+  "info": {
+    "description": "Construction machinery dataset, auto-labelled with Grounding DINO",
+    "version": "1.0",
+    "year": 2026,
+    "date_created": "2026-12-04"
+  },
+  "licenses": [
+    {
+      "id": 1,
+      "name": "Wikimedia Commons free licences (see source_url)",
+      "url": "https://commons.wikimedia.org"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "bulldozer_000.jpg",
+      "width": 1280,
+      "height": 701,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 2,
+      "file_name": "bulldozer_001.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 3,
+      "file_name": "bulldozer_002.jpg",
+      "width": 1280,
+      "height": 1071,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 4,
+      "file_name": "bulldozer_003.jpg",
+      "width": 1280,
+      "height": 785,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 5,
+      "file_name": "bulldozer_004.jpg",
+      "width": 1280,
+      "height": 1014,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 6,
+      "file_name": "bulldozer_005.jpg",
+      "width": 1280,
+      "height": 818,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 7,
+      "file_name": "bulldozer_006.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 8,
+      "file_name": "bulldozer_007.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 9,
+      "file_name": "bulldozer_008.jpg",
+      "width": 1280,
+      "height": 820,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 10,
+      "file_name": "bulldozer_009.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 11,
+      "file_name": "bulldozer_010.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 12,
+      "file_name": "bulldozer_011.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 13,
+      "file_name": "bulldozer_012.jpg",
+      "width": 1280,
+      "height": 1934,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 14,
+      "file_name": "bulldozer_013.jpg",
+      "width": 1280,
+      "height": 697,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 15,
+      "file_name": "bulldozer_014.jpg",
+      "width": 1280,
+      "height": 808,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 16,
+      "file_name": "bulldozer_015.jpg",
+      "width": 1280,
+      "height": 1675,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 17,
+      "file_name": "bulldozer_016.jpg",
+      "width": 1280,
+      "height": 1746,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 18,
+      "file_name": "bulldozer_017.jpg",
+      "width": 1280,
+      "height": 720,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 19,
+      "file_name": "bulldozer_018.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 20,
+      "file_name": "bulldozer_019.jpg",
+      "width": 1280,
+      "height": 1403,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 21,
+      "file_name": "bulldozer_020.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 22,
+      "file_name": "bulldozer_021.jpg",
+      "width": 1280,
+      "height": 873,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 23,
+      "file_name": "bulldozer_022.jpg",
+      "width": 1280,
+      "height": 651,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 24,
+      "file_name": "bulldozer_023.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 25,
+      "file_name": "bulldozer_024.jpg",
+      "width": 1280,
+      "height": 1006,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 26,
+      "file_name": "bulldozer_025.jpg",
+      "width": 1280,
+      "height": 854,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 27,
+      "file_name": "bulldozer_026.jpg",
+      "width": 1280,
+      "height": 854,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 28,
+      "file_name": "bulldozer_027.jpg",
+      "width": 1280,
+      "height": 719,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 29,
+      "file_name": "bulldozer_028.jpg",
+      "width": 1280,
+      "height": 852,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 30,
+      "file_name": "bulldozer_029.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 31,
+      "file_name": "bulldozer_030.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 32,
+      "file_name": "bulldozer_031.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 33,
+      "file_name": "bulldozer_032.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 34,
+      "file_name": "bulldozer_033.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 35,
+      "file_name": "bulldozer_034.jpg",
+      "width": 1280,
+      "height": 870,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 36,
+      "file_name": "bulldozer_035.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 37,
+      "file_name": "crane_0b26d27b53.jpg",
+      "width": 1280,
+      "height": 754,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mobile_Crane_(15754853099).jpg"
+    },
+    {
+      "id": 38,
+      "file_name": "crane_0cacc6c48f.jpg",
+      "width": 1280,
+      "height": 1792,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:332M3_hoisted_by_two_crane_trucks_outside_Bei%27anhe_Depot_(20240331075533).jpg"
+    },
+    {
+      "id": 39,
+      "file_name": "crane_12e9bc9145.jpg",
+      "width": 1280,
+      "height": 1823,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Br%C3%BCckenbaustelle_der_Deutschen_Bahn_--_2016_--_2333.jpg"
+    },
+    {
+      "id": 40,
+      "file_name": "crane_17081dea18.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadano_mobile_crane_in_Jyv%C3%A4skyl%C3%A4.jpg"
+    },
+    {
+      "id": 41,
+      "file_name": "crane_199fa6b710.jpg",
+      "width": 1280,
+      "height": 1792,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:332M3_hoisted_by_two_crane_trucks_outside_Bei%27anhe_Depot_(20240331075600).jpg"
+    },
+    {
+      "id": 42,
+      "file_name": "crane_1fb7e71c06.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crane_truck_in_Corning.jpg"
+    },
+    {
+      "id": 43,
+      "file_name": "crane_209ad40bda.jpg",
+      "width": 1280,
+      "height": 1709,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_crane_truck.jpg"
+    },
+    {
+      "id": 44,
+      "file_name": "crane_238753d5ca.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_MAZ-Galichanin_crane_truck_on_barge,_Oct_2026_08.jpg"
+    },
+    {
+      "id": 45,
+      "file_name": "crane_2f82e3847f.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Kremlevskaya_Embankment,_Hyundai_crane_truck,_Sept_2025_01.jpg"
+    },
+    {
+      "id": 46,
+      "file_name": "crane_3b945e4326.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Liebherr_LTM_1500-8.1_crane_truck_in_Taiwan.jpg"
+    },
+    {
+      "id": 47,
+      "file_name": "crane_47297048d0.jpg",
+      "width": 1280,
+      "height": 1792,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:332M3_hoisted_by_two_crane_trucks_outside_Bei%27anhe_Depot_(20240331075432).jpg"
+    },
+    {
+      "id": 48,
+      "file_name": "crane_47903d5f4d.jpg",
+      "width": 1280,
+      "height": 1920,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tatra_138_mobile_crane.jpg"
+    },
+    {
+      "id": 49,
+      "file_name": "crane_546fb62deb.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brannay-FR-89-levage_sur_chantier-juillet_2019-a4.jpg"
+    },
+    {
+      "id": 50,
+      "file_name": "crane_73c0d95f37.jpg",
+      "width": 1280,
+      "height": 851,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MAZ_crane_truck_in_Botevgrad,_Bulgaria_01.jpg"
+    },
+    {
+      "id": 51,
+      "file_name": "crane_7462188efb.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coles_Mobile_Crane,_%22Time_is_Money%22,_Vittorioso,_Malta_Feb_2011_-_Flickr_-_sludgegulper.jpg"
+    },
+    {
+      "id": 52,
+      "file_name": "crane_7ccda5ade1.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022-10-24_Zwei_mobile_Kr%C3%A4ne_f%C3%BCr_ein_Hallendach_Neubau_in_Werbach_5.jpg"
+    },
+    {
+      "id": 53,
+      "file_name": "crane_95781616f4.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022-10-24_Zwei_mobile_Kr%C3%A4ne_f%C3%BCr_ein_Hallendach_Neubau_in_Werbach_4.jpg"
+    },
+    {
+      "id": 54,
+      "file_name": "crane_9626134ec9.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022-10-24_Zwei_mobile_Kr%C3%A4ne_f%C3%BCr_ein_Hallendach_Neubau_in_Werbach.jpg"
+    },
+    {
+      "id": 55,
+      "file_name": "crane_9ec48532a4.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ainscough_Liebherr_Mobile_Crane_E16.jpg"
+    },
+    {
+      "id": 56,
+      "file_name": "crane_a75ed8c0fc.jpg",
+      "width": 1280,
+      "height": 839,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:TATRA_148_-_AB_063.2_mobile_crane_-_01.jpg"
+    },
+    {
+      "id": 57,
+      "file_name": "crane_a97a9930d7.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_MAZ-Galichanin_crane_truck_on_barge,_Oct_2026_02.jpg"
+    },
+    {
+      "id": 58,
+      "file_name": "crane_ad00bff7c7.jpg",
+      "width": 1280,
+      "height": 823,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liebherr_mobile_crane_in_Munich.jpg"
+    },
+    {
+      "id": 59,
+      "file_name": "crane_b9f3c315d3.jpg",
+      "width": 1280,
+      "height": 1792,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:332M3_hoisted_by_two_crane_trucks_outside_Bei%27anhe_Depot_(20240331075644).jpg"
+    },
+    {
+      "id": 60,
+      "file_name": "crane_c0bcb6053f.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Liebherr_LTM_1500-8.1_crane_truck_in_Taiwan_01.jpg"
+    },
+    {
+      "id": 61,
+      "file_name": "crane_c73d467b1d.jpg",
+      "width": 1280,
+      "height": 959,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Faun_mobile_telescope_crane_owned_by_Leemans_pic1.JPG"
+    },
+    {
+      "id": 62,
+      "file_name": "crane_ceed40b41a.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Liebherr_LTM_1500-8.1_crane_truck_lifting_a_Genie_S-85_Lift_Crane_01.jpg"
+    },
+    {
+      "id": 63,
+      "file_name": "crane_e6e1bcc4b6.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Liebherr_LTM_1500-8.1_crane_truck_lifting_a_Genie_S-85_Lift_Crane_02.jpg"
+    },
+    {
+      "id": 64,
+      "file_name": "crane_ec18eeae65.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_1114_(crane_truck)_in_Argentina.jpg"
+    },
+    {
+      "id": 65,
+      "file_name": "crane_f30abe1afd.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_MAZ-Galichanin_crane_truck_on_barge,_Oct_2026_09.jpg"
+    },
+    {
+      "id": 66,
+      "file_name": "crane_f5fc35728d.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Liebherr_LTM_1500-8.1_crane_truck_lifting_a_Genie_S-85_Lift_Crane.jpg"
+    },
+    {
+      "id": 67,
+      "file_name": "crane_fc29c1886b.jpg",
+      "width": 1280,
+      "height": 1920,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mobile_tower_crane,_Edmonton,_Alberta,_2026-09-27_02.jpg"
+    },
+    {
+      "id": 68,
+      "file_name": "crane_fca30a11fc.jpg",
+      "width": 1280,
+      "height": 1924,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KATO_truck_cranes_in_Baghdad,_Iraq.jpg"
+    },
+    {
+      "id": 69,
+      "file_name": "dump_truck_021ce150b4.jpg",
+      "width": 1280,
+      "height": 718,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exavator_and_Dump_Truck.jpg"
+    },
+    {
+      "id": 70,
+      "file_name": "dump_truck_06199dbd95.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Logan_Lake_Mining_Dump_Truck_1.jpg"
+    },
+    {
+      "id": 71,
+      "file_name": "dump_truck_0c1a9bcb8f.jpg",
+      "width": 1280,
+      "height": 932,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:ISUZU_GIGA,_Dump_Truck.jpg"
+    },
+    {
+      "id": 72,
+      "file_name": "dump_truck_148900727d.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D0%B2%D0%B0%D0%BB_%D0%9A%D1%80%D0%90%D0%97-256%D0%911_Dump_truck_KrAZ-256B1.jpg"
+    },
+    {
+      "id": 73,
+      "file_name": "dump_truck_18efedc2b7.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mini_dump_truck.jpg"
+    },
+    {
+      "id": 74,
+      "file_name": "dump_truck_237fa83317.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Linn_tracked_dump_truck.jpg"
+    },
+    {
+      "id": 75,
+      "file_name": "dump_truck_25d2f50305.jpg",
+      "width": 1280,
+      "height": 731,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1974_Dodge_D-series_dump_truck_white_wv1.jpg"
+    },
+    {
+      "id": 76,
+      "file_name": "dump_truck_2621acbb80.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yunjin_Kaituo_X300_dump_truck_001.jpg"
+    },
+    {
+      "id": 77,
+      "file_name": "dump_truck_287b82b8db.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Howo_Sinotruk_Mining_Dump_Truck_(Mining_Indonesia_2026).jpg"
+    },
+    {
+      "id": 78,
+      "file_name": "dump_truck_31e6538f9c.jpg",
+      "width": 1280,
+      "height": 852,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tomahawk_Speedway_-_dump_truck_packing.jpg"
+    },
+    {
+      "id": 79,
+      "file_name": "dump_truck_385662546a.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dump_Truck_at_Bengalon_(1).jpg"
+    },
+    {
+      "id": 80,
+      "file_name": "dump_truck_3cdbb21ec3.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dump_Truck_at_Bengalon_(2).jpg"
+    },
+    {
+      "id": 81,
+      "file_name": "dump_truck_41da09a990.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nufam_2023,_Rheinstetten_(P1130696).jpg"
+    },
+    {
+      "id": 82,
+      "file_name": "dump_truck_425b69b401.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dumper_articul%C3%A9_AUSA_D_300_AHG,_rue_du_Colombier,_Lyon_7e_(juin_2023).jpg"
+    },
+    {
+      "id": 83,
+      "file_name": "dump_truck_48590ba134.jpg",
+      "width": 1280,
+      "height": 850,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dump_truck_loading_(14250405401).jpg"
+    },
+    {
+      "id": 84,
+      "file_name": "dump_truck_4b112f2c3b.jpg",
+      "width": 1280,
+      "height": 720,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:20200507_Volvo_FMX_420_8x4.jpg"
+    },
+    {
+      "id": 85,
+      "file_name": "dump_truck_7350b42066.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dump_truck,_Sabir_(P1090306).jpg"
+    },
+    {
+      "id": 86,
+      "file_name": "dump_truck_772d7b3896.jpg",
+      "width": 1280,
+      "height": 918,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:ISUZU_Giga,_Dump_Truck,_Yellow.jpg"
+    },
+    {
+      "id": 87,
+      "file_name": "dump_truck_777e61020d.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:ISUZU_Giga,_Dump_Truck,_Green.jpg"
+    },
+    {
+      "id": 88,
+      "file_name": "dump_truck_7be671870d.jpg",
+      "width": 1280,
+      "height": 965,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Euclid_mining_dump_truck.jpg"
+    },
+    {
+      "id": 89,
+      "file_name": "dump_truck_808debeb21.jpg",
+      "width": 1280,
+      "height": 698,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:FEMA_-_40854_-_Dump_trucks_loaded_with_clay_staged_in_Valley_City,_North_Dakota.jpg"
+    },
+    {
+      "id": 90,
+      "file_name": "dump_truck_82acdf729b.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sad_dump_truck_%3D(.jpg"
+    },
+    {
+      "id": 91,
+      "file_name": "dump_truck_880e95ae7d.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aveling_Barford_dumper_at_Tytyri_Mine_Experience.jpg"
+    },
+    {
+      "id": 92,
+      "file_name": "dump_truck_8c3a2674c7.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caterpillar_mining_dump_trucks_await_export,_Port_of_Houston_(6859400894).jpg"
+    },
+    {
+      "id": 93,
+      "file_name": "dump_truck_9d33004da4.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tank_and_dump_trucks_connected_near_Shibuya_station_redevelopment_2.jpg"
+    },
+    {
+      "id": 94,
+      "file_name": "dump_truck_a259a424e3.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eastern_Washington_Truck.jpg"
+    },
+    {
+      "id": 95,
+      "file_name": "dump_truck_a513671951.jpg",
+      "width": 1280,
+      "height": 1028,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dump_hauler_vegmuseum.jpg"
+    },
+    {
+      "id": 96,
+      "file_name": "dump_truck_aaf17c90e6.jpg",
+      "width": 1280,
+      "height": 964,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Building_demolition_in_Ebisu.jpg"
+    },
+    {
+      "id": 97,
+      "file_name": "dump_truck_ab85279b09.jpg",
+      "width": 1280,
+      "height": 844,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dump_truck,_Jamaica_Bay,_NY,_1973.jpg"
+    },
+    {
+      "id": 98,
+      "file_name": "dump_truck_b04985763e.jpg",
+      "width": 1280,
+      "height": 848,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:FAW_Tiger_V_4x2_dump_truck.jpg"
+    },
+    {
+      "id": 99,
+      "file_name": "dump_truck_b50fe3b65d.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:GHMC_(Greater_Hyderabad_Municipality_Corporation)_truck_back_from_dumping_rocks-earth_into_what_is_left_of_a_lake_near_the_Hitex_cricket_ground.jpg"
+    },
+    {
+      "id": 100,
+      "file_name": "dump_truck_b770ebd5b4.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D0%B2%D0%B0%D0%BB_%D0%9A%D1%80%D0%90%D0%97-256%D0%911_Dump_truck_KrAZ-256B1.png"
+    },
+    {
+      "id": 101,
+      "file_name": "dump_truck_b83f847ab4.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Logan_Lake_Mining_Dump_Truck_2.jpg"
+    },
+    {
+      "id": 102,
+      "file_name": "dump_truck_be3f173278.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:ISUZU_FORWARD,_Dump_Truck,_white-color.jpg"
+    },
+    {
+      "id": 103,
+      "file_name": "dump_truck_c038d3e3e5.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yuejin_Kaituo_X500_dump_truck_001.jpg"
+    },
+    {
+      "id": 104,
+      "file_name": "dump_truck_c0dc602f21.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nufam_2023,_Rheinstetten_(P1130695).jpg"
+    },
+    {
+      "id": 105,
+      "file_name": "dump_truck_c98fbd8fda.jpg",
+      "width": 1280,
+      "height": 843,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Army_Dump_truck_1541.jpg"
+    },
+    {
+      "id": 106,
+      "file_name": "dump_truck_ce0ab891d2.jpg",
+      "width": 1280,
+      "height": 893,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Arocs_-_dump_truck_version_(1).JPG"
+    },
+    {
+      "id": 107,
+      "file_name": "dump_truck_da92ef04ae.jpg",
+      "width": 1280,
+      "height": 778,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kenworth_T800_dump_truck,_Loveland_CO.jpg"
+    },
+    {
+      "id": 108,
+      "file_name": "dump_truck_dd00917d56.jpg",
+      "width": 1280,
+      "height": 720,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:ZIL-MMZ-4502_dump_truck_with_gas_cylinders_in_Ukraine.jpg"
+    },
+    {
+      "id": 109,
+      "file_name": "dump_truck_df3ae2112c.jpg",
+      "width": 1280,
+      "height": 758,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tip_truck_dumping_gravel,_circa_1930.jpg"
+    },
+    {
+      "id": 110,
+      "file_name": "dump_truck_e669179aa1.jpg",
+      "width": 1280,
+      "height": 933,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:CDOT_dump-plow_truck,_Ft._Collins.jpg"
+    },
+    {
+      "id": 111,
+      "file_name": "dump_truck_f29124daa4.jpg",
+      "width": 1280,
+      "height": 859,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bulldozer_pulls_two_dump_trucks,_Alaska_1973.JPEG"
+    },
+    {
+      "id": 112,
+      "file_name": "dump_truck_f5f66cce02.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zenkoku_Utamarokai_Daisan_Yozakura-maru_Hino_ZM_Dump_Truck_(Forward-Night).jpg"
+    },
+    {
+      "id": 113,
+      "file_name": "dump_truck_f8d4b2f00a.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kenworth_Tractor_Trailer_Dump_Truck.jpg"
+    },
+    {
+      "id": 114,
+      "file_name": "dump_truck_ff8404449b.jpg",
+      "width": 1280,
+      "height": 837,
+      "license": 1,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dump_truck_in_St._Louis,_Missouri.JPEG"
+    },
+    {
+      "id": 115,
+      "file_name": "excavator_000.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 116,
+      "file_name": "excavator_001.jpg",
+      "width": 1280,
+      "height": 854,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 117,
+      "file_name": "excavator_002.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 118,
+      "file_name": "excavator_003.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 119,
+      "file_name": "excavator_004.jpg",
+      "width": 1280,
+      "height": 719,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 120,
+      "file_name": "excavator_005.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 121,
+      "file_name": "excavator_006.jpg",
+      "width": 1280,
+      "height": 1920,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 122,
+      "file_name": "excavator_007.jpg",
+      "width": 1280,
+      "height": 1030,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 123,
+      "file_name": "excavator_008.jpg",
+      "width": 1280,
+      "height": 822,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 124,
+      "file_name": "excavator_009.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 125,
+      "file_name": "excavator_010.jpg",
+      "width": 1280,
+      "height": 1070,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 126,
+      "file_name": "excavator_011.jpg",
+      "width": 1280,
+      "height": 964,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 127,
+      "file_name": "excavator_012.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 128,
+      "file_name": "excavator_013.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 129,
+      "file_name": "excavator_014.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 130,
+      "file_name": "excavator_015.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 131,
+      "file_name": "excavator_016.jpg",
+      "width": 1280,
+      "height": 857,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 132,
+      "file_name": "excavator_017.jpg",
+      "width": 1280,
+      "height": 846,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 133,
+      "file_name": "excavator_018.jpg",
+      "width": 1280,
+      "height": 1912,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 134,
+      "file_name": "excavator_019.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 135,
+      "file_name": "excavator_020.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 136,
+      "file_name": "excavator_021.jpg",
+      "width": 1280,
+      "height": 720,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 137,
+      "file_name": "excavator_022.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 138,
+      "file_name": "excavator_023.jpg",
+      "width": 1280,
+      "height": 1148,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 139,
+      "file_name": "excavator_024.jpg",
+      "width": 1280,
+      "height": 605,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 140,
+      "file_name": "excavator_025.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 141,
+      "file_name": "excavator_026.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 142,
+      "file_name": "excavator_027.jpg",
+      "width": 1280,
+      "height": 852,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 143,
+      "file_name": "excavator_028.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 144,
+      "file_name": "excavator_029.jpg",
+      "width": 1280,
+      "height": 852,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 145,
+      "file_name": "excavator_030.jpg",
+      "width": 1280,
+      "height": 898,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 146,
+      "file_name": "excavator_031.jpg",
+      "width": 1280,
+      "height": 851,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 147,
+      "file_name": "excavator_032.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 148,
+      "file_name": "excavator_033.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 149,
+      "file_name": "excavator_034.jpg",
+      "width": 1280,
+      "height": 719,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 150,
+      "file_name": "excavator_035.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 151,
+      "file_name": "excavator_036.jpg",
+      "width": 1280,
+      "height": 721,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 152,
+      "file_name": "excavator_037.jpg",
+      "width": 1280,
+      "height": 852,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 153,
+      "file_name": "excavator_038.jpg",
+      "width": 1280,
+      "height": 719,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 154,
+      "file_name": "excavator_039.jpg",
+      "width": 1280,
+      "height": 810,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 155,
+      "file_name": "excavator_040.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 156,
+      "file_name": "excavator_041.jpg",
+      "width": 1280,
+      "height": 853,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 157,
+      "file_name": "excavator_042.jpg",
+      "width": 1280,
+      "height": 779,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 158,
+      "file_name": "excavator_043.jpg",
+      "width": 1280,
+      "height": 1707,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 159,
+      "file_name": "excavator_044.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 160,
+      "file_name": "excavator_045.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 161,
+      "file_name": "excavator_046.jpg",
+      "width": 1280,
+      "height": 643,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 162,
+      "file_name": "excavator_047.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 163,
+      "file_name": "excavator_048.jpg",
+      "width": 1280,
+      "height": 959,
+      "license": 1,
+      "source_url": "unknown"
+    },
+    {
+      "id": 164,
+      "file_name": "excavator_049.jpg",
+      "width": 1280,
+      "height": 960,
+      "license": 1,
+      "source_url": "unknown"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        113.73,
+        92.11,
+        784.23,
+        411.49
+      ],
+      "area": 322702.8,
+      "score": 0.9545,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        183.75,
+        274.78,
+        1020.13,
+        426.08
+      ],
+      "area": 434656.99,
+      "score": 0.9417,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        55.66,
+        160.28,
+        1173.5,
+        847.42
+      ],
+      "area": 994447.37,
+      "score": 0.904,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 2,
+      "bbox": [
+        13.82,
+        113.2,
+        1260.57,
+        656.02
+      ],
+      "area": 826959.13,
+      "score": 0.782,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 5,
+      "image_id": 4,
+      "category_id": 2,
+      "bbox": [
+        39.73,
+        134.71,
+        179.7,
+        132.83
+      ],
+      "area": 23869.55,
+      "score": 0.4051,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 6,
+      "image_id": 4,
+      "category_id": 2,
+      "bbox": [
+        243.38,
+        129.57,
+        121.53,
+        113.56
+      ],
+      "area": 13800.95,
+      "score": 0.4015,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 7,
+      "image_id": 4,
+      "category_id": 2,
+      "bbox": [
+        466.51,
+        105.7,
+        177.98,
+        95.56
+      ],
+      "area": 17007.77,
+      "score": 0.3833,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 8,
+      "image_id": 5,
+      "category_id": 2,
+      "bbox": [
+        68.84,
+        69.33,
+        1076.35,
+        864.06
+      ],
+      "area": 930030.98,
+      "score": 0.9345,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 9,
+      "image_id": 6,
+      "category_id": 2,
+      "bbox": [
+        404.04,
+        280.08,
+        268.42,
+        255.84
+      ],
+      "area": 68672.57,
+      "score": 0.8589,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 10,
+      "image_id": 7,
+      "category_id": 2,
+      "bbox": [
+        136.11,
+        106.08,
+        773.3,
+        453.84
+      ],
+      "area": 350954.47,
+      "score": 0.7269,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 11,
+      "image_id": 8,
+      "category_id": 2,
+      "bbox": [
+        534.47,
+        387.08,
+        294.63,
+        175.06
+      ],
+      "area": 51577.93,
+      "score": 0.9482,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 12,
+      "image_id": 9,
+      "category_id": 2,
+      "bbox": [
+        93.9,
+        294.97,
+        1034.32,
+        415.97
+      ],
+      "area": 430246.09,
+      "score": 0.4176,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 13,
+      "image_id": 10,
+      "category_id": 2,
+      "bbox": [
+        674.41,
+        309.86,
+        475.33,
+        421.76
+      ],
+      "area": 200475.18,
+      "score": 0.9532,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 14,
+      "image_id": 11,
+      "category_id": 2,
+      "bbox": [
+        390.65,
+        189.86,
+        532.05,
+        571.06
+      ],
+      "area": 303832.47,
+      "score": 0.9393,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 15,
+      "image_id": 12,
+      "category_id": 2,
+      "bbox": [
+        330.67,
+        235.55,
+        529.61,
+        462.42
+      ],
+      "area": 244902.26,
+      "score": 0.9582,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 16,
+      "image_id": 13,
+      "category_id": 2,
+      "bbox": [
+        2.03,
+        1038.81,
+        970.38,
+        823.1
+      ],
+      "area": 798719.78,
+      "score": 0.7389,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 17,
+      "image_id": 14,
+      "category_id": 2,
+      "bbox": [
+        133.16,
+        57.7,
+        1098.43,
+        572.48
+      ],
+      "area": 628829.21,
+      "score": 0.8008,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 18,
+      "image_id": 14,
+      "category_id": 2,
+      "bbox": [
+        713.55,
+        127.43,
+        267.78,
+        197.55
+      ],
+      "area": 52899.94,
+      "score": 0.3599,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 19,
+      "image_id": 15,
+      "category_id": 2,
+      "bbox": [
+        171.69,
+        57.35,
+        902.08,
+        593.29
+      ],
+      "area": 535195.04,
+      "score": 0.9434,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 20,
+      "image_id": 16,
+      "category_id": 2,
+      "bbox": [
+        2.49,
+        272.06,
+        1006.27,
+        663.37
+      ],
+      "area": 667529.33,
+      "score": 0.4077,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 21,
+      "image_id": 17,
+      "category_id": 2,
+      "bbox": [
+        614.63,
+        515.84,
+        590.11,
+        561.05
+      ],
+      "area": 331081.22,
+      "score": 0.9607,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 22,
+      "image_id": 18,
+      "category_id": 2,
+      "bbox": [
+        281.3,
+        327.36,
+        276.07,
+        157.34
+      ],
+      "area": 43436.85,
+      "score": 0.9656,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 23,
+      "image_id": 19,
+      "category_id": 2,
+      "bbox": [
+        508.4,
+        356.83,
+        579.26,
+        338.6
+      ],
+      "area": 196137.44,
+      "score": 0.9473,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 24,
+      "image_id": 20,
+      "category_id": 2,
+      "bbox": [
+        13.81,
+        35.48,
+        1244.13,
+        1354.94
+      ],
+      "area": 1685721.5,
+      "score": 0.8113,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 25,
+      "image_id": 21,
+      "category_id": 2,
+      "bbox": [
+        338.14,
+        147.8,
+        660.44,
+        542.29
+      ],
+      "area": 358150.01,
+      "score": 0.5948,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 26,
+      "image_id": 21,
+      "category_id": 2,
+      "bbox": [
+        0.72,
+        120.97,
+        349.24,
+        613.09
+      ],
+      "area": 214115.55,
+      "score": 0.5043,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 27,
+      "image_id": 21,
+      "category_id": 2,
+      "bbox": [
+        755.19,
+        371.29,
+        522.82,
+        478.0
+      ],
+      "area": 249907.96,
+      "score": 0.3948,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 28,
+      "image_id": 21,
+      "category_id": 2,
+      "bbox": [
+        881.02,
+        155.77,
+        396.93,
+        302.69
+      ],
+      "area": 120146.74,
+      "score": 0.3724,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 29,
+      "image_id": 22,
+      "category_id": 2,
+      "bbox": [
+        2.16,
+        1.25,
+        1112.88,
+        849.95
+      ],
+      "area": 945892.36,
+      "score": 0.4009,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 30,
+      "image_id": 22,
+      "category_id": 2,
+      "bbox": [
+        876.61,
+        0.99,
+        381.9,
+        489.0
+      ],
+      "area": 186749.1,
+      "score": 0.3557,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 31,
+      "image_id": 23,
+      "category_id": 2,
+      "bbox": [
+        27.9,
+        52.47,
+        1108.19,
+        591.2
+      ],
+      "area": 655161.93,
+      "score": 0.4799,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 32,
+      "image_id": 24,
+      "category_id": 2,
+      "bbox": [
+        28.19,
+        211.81,
+        1003.84,
+        529.32
+      ],
+      "area": 531352.59,
+      "score": 0.94,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 33,
+      "image_id": 25,
+      "category_id": 2,
+      "bbox": [
+        0.01,
+        82.36,
+        1279.99,
+        920.92
+      ],
+      "area": 1178768.39,
+      "score": 0.5172,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 34,
+      "image_id": 26,
+      "category_id": 2,
+      "bbox": [
+        382.48,
+        263.48,
+        680.62,
+        385.74
+      ],
+      "area": 262542.36,
+      "score": 0.5633,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 35,
+      "image_id": 27,
+      "category_id": 2,
+      "bbox": [
+        383.39,
+        263.5,
+        679.8,
+        383.15
+      ],
+      "area": 260465.37,
+      "score": 0.4806,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 36,
+      "image_id": 28,
+      "category_id": 2,
+      "bbox": [
+        633.16,
+        158.13,
+        607.46,
+        384.65
+      ],
+      "area": 233659.49,
+      "score": 0.5271,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 37,
+      "image_id": 28,
+      "category_id": 2,
+      "bbox": [
+        58.92,
+        182.14,
+        681.72,
+        448.28
+      ],
+      "area": 305601.44,
+      "score": 0.4992,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 38,
+      "image_id": 28,
+      "category_id": 2,
+      "bbox": [
+        49.76,
+        2.33,
+        1215.34,
+        625.31
+      ],
+      "area": 759964.26,
+      "score": 0.4045,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 39,
+      "image_id": 28,
+      "category_id": 2,
+      "bbox": [
+        854.78,
+        0.56,
+        423.69,
+        204.94
+      ],
+      "area": 86831.03,
+      "score": 0.3578,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 40,
+      "image_id": 28,
+      "category_id": 2,
+      "bbox": [
+        462.9,
+        0.52,
+        530.58,
+        166.39
+      ],
+      "area": 88283.21,
+      "score": 0.3382,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 41,
+      "image_id": 29,
+      "category_id": 2,
+      "bbox": [
+        173.23,
+        200.2,
+        815.14,
+        553.09
+      ],
+      "area": 450845.78,
+      "score": 0.9459,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 42,
+      "image_id": 30,
+      "category_id": 2,
+      "bbox": [
+        131.66,
+        102.69,
+        586.08,
+        509.52
+      ],
+      "area": 298619.48,
+      "score": 0.898,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 43,
+      "image_id": 31,
+      "category_id": 2,
+      "bbox": [
+        342.32,
+        242.18,
+        563.4,
+        296.01
+      ],
+      "area": 166772.03,
+      "score": 0.7742,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 44,
+      "image_id": 32,
+      "category_id": 2,
+      "bbox": [
+        1.89,
+        2.44,
+        1252.5,
+        954.14
+      ],
+      "area": 1195060.35,
+      "score": 0.887,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 45,
+      "image_id": 33,
+      "category_id": 2,
+      "bbox": [
+        519.37,
+        211.37,
+        757.46,
+        610.95
+      ],
+      "area": 462770.19,
+      "score": 0.8685,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 46,
+      "image_id": 34,
+      "category_id": 2,
+      "bbox": [
+        517.4,
+        211.74,
+        759.75,
+        611.44
+      ],
+      "area": 464541.54,
+      "score": 0.8403,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 47,
+      "image_id": 34,
+      "category_id": 2,
+      "bbox": [
+        421.31,
+        344.12,
+        50.24,
+        49.9
+      ],
+      "area": 2506.98,
+      "score": 0.3343,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 48,
+      "image_id": 35,
+      "category_id": 2,
+      "bbox": [
+        76.63,
+        68.9,
+        1110.12,
+        749.4
+      ],
+      "area": 831923.93,
+      "score": 0.942,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 49,
+      "image_id": 36,
+      "category_id": 2,
+      "bbox": [
+        2.17,
+        6.12,
+        1275.47,
+        1697.73
+      ],
+      "area": 2165403.68,
+      "score": 0.8762,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 50,
+      "image_id": 37,
+      "category_id": 3,
+      "bbox": [
+        50.8,
+        99.2,
+        1198.03,
+        580.03
+      ],
+      "area": 694893.34,
+      "score": 0.4182,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 51,
+      "image_id": 38,
+      "category_id": 3,
+      "bbox": [
+        190.87,
+        171.34,
+        713.12,
+        1428.75
+      ],
+      "area": 1018870.2,
+      "score": 0.3486,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 52,
+      "image_id": 38,
+      "category_id": 3,
+      "bbox": [
+        744.71,
+        0.78,
+        198.52,
+        641.71
+      ],
+      "area": 127392.27,
+      "score": 0.335,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 53,
+      "image_id": 39,
+      "category_id": 3,
+      "bbox": [
+        666.19,
+        149.9,
+        176.35,
+        1401.93
+      ],
+      "area": 247230.36,
+      "score": 0.3657,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 54,
+      "image_id": 40,
+      "category_id": 3,
+      "bbox": [
+        470.17,
+        90.82,
+        626.4,
+        1409.59
+      ],
+      "area": 882967.18,
+      "score": 0.5324,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 55,
+      "image_id": 41,
+      "category_id": 3,
+      "bbox": [
+        328.02,
+        50.65,
+        749.05,
+        1436.82
+      ],
+      "area": 1076250.02,
+      "score": 0.4861,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 56,
+      "image_id": 42,
+      "category_id": 3,
+      "bbox": [
+        20.79,
+        535.14,
+        1127.3,
+        534.7
+      ],
+      "area": 602767.31,
+      "score": 0.4013,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 57,
+      "image_id": 43,
+      "category_id": 3,
+      "bbox": [
+        19.57,
+        129.22,
+        1111.59,
+        1281.05
+      ],
+      "area": 1424002.37,
+      "score": 0.3651,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 58,
+      "image_id": 44,
+      "category_id": 3,
+      "bbox": [
+        124.71,
+        243.06,
+        1091.86,
+        307.46
+      ],
+      "area": 335703.28,
+      "score": 0.3148,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 59,
+      "image_id": 45,
+      "category_id": 3,
+      "bbox": [
+        142.43,
+        215.5,
+        571.8,
+        213.4
+      ],
+      "area": 122022.12,
+      "score": 0.3143,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 60,
+      "image_id": 46,
+      "category_id": 3,
+      "bbox": [
+        1.64,
+        1.12,
+        794.87,
+        885.03
+      ],
+      "area": 703483.8,
+      "score": 0.4458,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 61,
+      "image_id": 47,
+      "category_id": 3,
+      "bbox": [
+        293.2,
+        48.72,
+        574.52,
+        1464.47
+      ],
+      "area": 841367.3,
+      "score": 0.3502,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 62,
+      "image_id": 48,
+      "category_id": 3,
+      "bbox": [
+        353.28,
+        3.48,
+        899.01,
+        1066.07
+      ],
+      "area": 958407.59,
+      "score": 0.403,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 63,
+      "image_id": 49,
+      "category_id": 3,
+      "bbox": [
+        177.53,
+        170.73,
+        790.25,
+        1226.09
+      ],
+      "area": 968917.62,
+      "score": 0.4028,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 64,
+      "image_id": 50,
+      "category_id": 3,
+      "bbox": [
+        133.94,
+        150.72,
+        1012.66,
+        503.36
+      ],
+      "area": 509732.54,
+      "score": 0.3578,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 65,
+      "image_id": 51,
+      "category_id": 3,
+      "bbox": [
+        69.3,
+        15.09,
+        1135.04,
+        856.18
+      ],
+      "area": 971798.55,
+      "score": 0.3517,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 66,
+      "image_id": 52,
+      "category_id": 3,
+      "bbox": [
+        115.8,
+        193.1,
+        465.29,
+        440.83
+      ],
+      "area": 205113.79,
+      "score": 0.3604,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 67,
+      "image_id": 53,
+      "category_id": 3,
+      "bbox": [
+        93.36,
+        361.03,
+        1051.05,
+        581.9
+      ],
+      "area": 611605.99,
+      "score": 0.4401,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 68,
+      "image_id": 54,
+      "category_id": 3,
+      "bbox": [
+        211.85,
+        140.21,
+        758.87,
+        444.03
+      ],
+      "area": 336961.05,
+      "score": 0.4227,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 69,
+      "image_id": 55,
+      "category_id": 3,
+      "bbox": [
+        336.18,
+        46.42,
+        375.62,
+        757.83
+      ],
+      "area": 284656.1,
+      "score": 0.9091,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 70,
+      "image_id": 56,
+      "category_id": 3,
+      "bbox": [
+        310.33,
+        198.38,
+        269.07,
+        371.67
+      ],
+      "area": 100005.25,
+      "score": 0.4493,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 71,
+      "image_id": 56,
+      "category_id": 3,
+      "bbox": [
+        309.2,
+        197.88,
+        645.91,
+        568.25
+      ],
+      "area": 367038.36,
+      "score": 0.3983,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 72,
+      "image_id": 57,
+      "category_id": 3,
+      "bbox": [
+        428.85,
+        143.49,
+        466.72,
+        1201.54
+      ],
+      "area": 560782.75,
+      "score": 0.3736,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 73,
+      "image_id": 58,
+      "category_id": 3,
+      "bbox": [
+        25.83,
+        30.6,
+        1237.34,
+        673.02
+      ],
+      "area": 832754.57,
+      "score": 0.455,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 74,
+      "image_id": 59,
+      "category_id": 3,
+      "bbox": [
+        466.5,
+        76.09,
+        668.03,
+        1386.78
+      ],
+      "area": 926410.64,
+      "score": 0.4823,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 75,
+      "image_id": 59,
+      "category_id": 3,
+      "bbox": [
+        365.96,
+        232.05,
+        331.79,
+        968.71
+      ],
+      "area": 321408.29,
+      "score": 0.4074,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 76,
+      "image_id": 59,
+      "category_id": 3,
+      "bbox": [
+        939.14,
+        0.81,
+        206.99,
+        643.12
+      ],
+      "area": 133119.41,
+      "score": 0.3184,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 77,
+      "image_id": 60,
+      "category_id": 3,
+      "bbox": [
+        523.55,
+        29.98,
+        249.47,
+        803.06
+      ],
+      "area": 200339.38,
+      "score": 0.4799,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 78,
+      "image_id": 60,
+      "category_id": 3,
+      "bbox": [
+        609.73,
+        161.82,
+        399.63,
+        299.14
+      ],
+      "area": 119545.32,
+      "score": 0.3611,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 79,
+      "image_id": 61,
+      "category_id": 3,
+      "bbox": [
+        393.68,
+        13.61,
+        425.41,
+        922.16
+      ],
+      "area": 392296.09,
+      "score": 0.3101,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 80,
+      "image_id": 62,
+      "category_id": 3,
+      "bbox": [
+        803.69,
+        434.12,
+        182.72,
+        261.92
+      ],
+      "area": 47858.02,
+      "score": 0.685,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 81,
+      "image_id": 62,
+      "category_id": 3,
+      "bbox": [
+        151.09,
+        0.28,
+        436.49,
+        743.78
+      ],
+      "area": 324652.53,
+      "score": 0.5677,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 82,
+      "image_id": 62,
+      "category_id": 3,
+      "bbox": [
+        495.08,
+        188.92,
+        284.86,
+        233.83
+      ],
+      "area": 66608.81,
+      "score": 0.3803,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 83,
+      "image_id": 63,
+      "category_id": 3,
+      "bbox": [
+        831.97,
+        482.03,
+        241.46,
+        364.87
+      ],
+      "area": 88101.51,
+      "score": 0.6752,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 84,
+      "image_id": 63,
+      "category_id": 3,
+      "bbox": [
+        223.32,
+        0.6,
+        527.98,
+        819.64
+      ],
+      "area": 432753.53,
+      "score": 0.4273,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 85,
+      "image_id": 64,
+      "category_id": 3,
+      "bbox": [
+        89.8,
+        1.37,
+        1161.18,
+        886.62
+      ],
+      "area": 1029525.41,
+      "score": 0.3401,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 86,
+      "image_id": 65,
+      "category_id": 3,
+      "bbox": [
+        146.07,
+        87.49,
+        1055.58,
+        446.74
+      ],
+      "area": 471569.81,
+      "score": 0.3285,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 87,
+      "image_id": 66,
+      "category_id": 3,
+      "bbox": [
+        849.57,
+        884.24,
+        323.08,
+        475.24
+      ],
+      "area": 153540.54,
+      "score": 0.7177,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 88,
+      "image_id": 66,
+      "category_id": 3,
+      "bbox": [
+        18.15,
+        47.22,
+        792.15,
+        1276.52
+      ],
+      "area": 1011195.32,
+      "score": 0.6404,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 89,
+      "image_id": 66,
+      "category_id": 3,
+      "bbox": [
+        0.29,
+        790.58,
+        147.52,
+        463.31
+      ],
+      "area": 68347.49,
+      "score": 0.4777,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 90,
+      "image_id": 66,
+      "category_id": 3,
+      "bbox": [
+        581.28,
+        515.12,
+        304.2,
+        313.33
+      ],
+      "area": 95314.99,
+      "score": 0.4395,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 91,
+      "image_id": 67,
+      "category_id": 3,
+      "bbox": [
+        249.82,
+        56.93,
+        677.53,
+        1860.16
+      ],
+      "area": 1260314.2,
+      "score": 0.7353,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 92,
+      "image_id": 68,
+      "category_id": 3,
+      "bbox": [
+        75.23,
+        180.6,
+        1202.75,
+        1404.85
+      ],
+      "area": 1689683.34,
+      "score": 0.4909,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 93,
+      "image_id": 69,
+      "category_id": 4,
+      "bbox": [
+        779.12,
+        459.58,
+        341.99,
+        167.84
+      ],
+      "area": 57399.6,
+      "score": 0.333,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 94,
+      "image_id": 70,
+      "category_id": 4,
+      "bbox": [
+        2.23,
+        1.84,
+        1234.72,
+        782.25
+      ],
+      "area": 965859.72,
+      "score": 0.3463,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 95,
+      "image_id": 71,
+      "category_id": 4,
+      "bbox": [
+        75.09,
+        211.69,
+        1176.84,
+        593.88
+      ],
+      "area": 698901.74,
+      "score": 0.3468,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 96,
+      "image_id": 72,
+      "category_id": 4,
+      "bbox": [
+        91.96,
+        106.73,
+        1015.38,
+        757.78
+      ],
+      "area": 769434.66,
+      "score": 0.5384,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 97,
+      "image_id": 73,
+      "category_id": 4,
+      "bbox": [
+        3.46,
+        0.0,
+        1168.28,
+        955.42
+      ],
+      "area": 1116198.08,
+      "score": 0.3755,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 98,
+      "image_id": 74,
+      "category_id": 4,
+      "bbox": [
+        223.91,
+        64.45,
+        994.62,
+        846.26
+      ],
+      "area": 841707.12,
+      "score": 0.5519,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 99,
+      "image_id": 75,
+      "category_id": 4,
+      "bbox": [
+        29.22,
+        73.27,
+        1228.54,
+        595.6
+      ],
+      "area": 731718.42,
+      "score": 0.6305,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 100,
+      "image_id": 76,
+      "category_id": 4,
+      "bbox": [
+        34.93,
+        209.2,
+        1222.73,
+        618.11
+      ],
+      "area": 755781.64,
+      "score": 0.567,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 101,
+      "image_id": 77,
+      "category_id": 4,
+      "bbox": [
+        228.17,
+        18.49,
+        951.46,
+        814.23
+      ],
+      "area": 774707.28,
+      "score": 0.4107,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 102,
+      "image_id": 77,
+      "category_id": 4,
+      "bbox": [
+        1083.79,
+        414.71,
+        184.78,
+        268.15
+      ],
+      "area": 49548.76,
+      "score": 0.3324,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 103,
+      "image_id": 78,
+      "category_id": 4,
+      "bbox": [
+        130.41,
+        142.97,
+        1059.94,
+        526.49
+      ],
+      "area": 558047.81,
+      "score": 0.6459,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 104,
+      "image_id": 79,
+      "category_id": 4,
+      "bbox": [
+        331.67,
+        289.95,
+        703.96,
+        336.66
+      ],
+      "area": 236995.17,
+      "score": 0.5022,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 105,
+      "image_id": 80,
+      "category_id": 4,
+      "bbox": [
+        284.49,
+        317.08,
+        589.86,
+        306.12
+      ],
+      "area": 180567.94,
+      "score": 0.3485,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 106,
+      "image_id": 81,
+      "category_id": 4,
+      "bbox": [
+        123.08,
+        20.3,
+        1117.86,
+        872.6
+      ],
+      "area": 975444.64,
+      "score": 0.3673,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 107,
+      "image_id": 82,
+      "category_id": 4,
+      "bbox": [
+        214.64,
+        4.37,
+        823.84,
+        948.72
+      ],
+      "area": 781593.48,
+      "score": 0.3411,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 108,
+      "image_id": 83,
+      "category_id": 4,
+      "bbox": [
+        214.08,
+        458.7,
+        431.96,
+        192.4
+      ],
+      "area": 83109.1,
+      "score": 0.3311,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 109,
+      "image_id": 84,
+      "category_id": 4,
+      "bbox": [
+        77.55,
+        55.75,
+        1106.4,
+        587.55
+      ],
+      "area": 650065.32,
+      "score": 0.5894,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 110,
+      "image_id": 85,
+      "category_id": 4,
+      "bbox": [
+        238.86,
+        203.87,
+        755.88,
+        535.2
+      ],
+      "area": 404546.98,
+      "score": 0.6526,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 111,
+      "image_id": 86,
+      "category_id": 4,
+      "bbox": [
+        15.15,
+        181.49,
+        1258.69,
+        513.23
+      ],
+      "area": 645997.47,
+      "score": 0.4882,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 112,
+      "image_id": 87,
+      "category_id": 4,
+      "bbox": [
+        62.37,
+        193.66,
+        1165.95,
+        628.54
+      ],
+      "area": 732846.21,
+      "score": 0.5036,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 113,
+      "image_id": 88,
+      "category_id": 4,
+      "bbox": [
+        0.91,
+        7.53,
+        1268.4,
+        887.89
+      ],
+      "area": 1126199.68,
+      "score": 0.5468,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 114,
+      "image_id": 89,
+      "category_id": 4,
+      "bbox": [
+        340.75,
+        322.38,
+        479.47,
+        348.54
+      ],
+      "area": 167114.47,
+      "score": 0.415,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 115,
+      "image_id": 89,
+      "category_id": 4,
+      "bbox": [
+        0.57,
+        330.89,
+        465.55,
+        325.52
+      ],
+      "area": 151545.84,
+      "score": 0.4118,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 116,
+      "image_id": 90,
+      "category_id": 4,
+      "bbox": [
+        362.3,
+        198.41,
+        533.84,
+        483.29
+      ],
+      "area": 257999.53,
+      "score": 0.5117,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 117,
+      "image_id": 91,
+      "category_id": 4,
+      "bbox": [
+        145.26,
+        134.39,
+        942.46,
+        696.14
+      ],
+      "area": 656084.1,
+      "score": 0.5544,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 118,
+      "image_id": 92,
+      "category_id": 4,
+      "bbox": [
+        2.1,
+        313.21,
+        1275.48,
+        415.56
+      ],
+      "area": 530038.47,
+      "score": 0.3257,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 119,
+      "image_id": 93,
+      "category_id": 4,
+      "bbox": [
+        146.5,
+        363.37,
+        766.98,
+        411.8
+      ],
+      "area": 315842.36,
+      "score": 0.3155,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 120,
+      "image_id": 94,
+      "category_id": 4,
+      "bbox": [
+        822.38,
+        373.51,
+        360.36,
+        202.32
+      ],
+      "area": 72908.04,
+      "score": 0.4901,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 121,
+      "image_id": 94,
+      "category_id": 4,
+      "bbox": [
+        533.05,
+        375.48,
+        218.72,
+        153.95
+      ],
+      "area": 33671.94,
+      "score": 0.4901,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 122,
+      "image_id": 95,
+      "category_id": 4,
+      "bbox": [
+        205.92,
+        137.0,
+        927.63,
+        795.58
+      ],
+      "area": 738003.88,
+      "score": 0.6086,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 123,
+      "image_id": 96,
+      "category_id": 4,
+      "bbox": [
+        0.69,
+        384.18,
+        500.1,
+        520.48
+      ],
+      "area": 260292.05,
+      "score": 0.3329,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 124,
+      "image_id": 97,
+      "category_id": 4,
+      "bbox": [
+        447.87,
+        408.82,
+        96.61,
+        57.6
+      ],
+      "area": 5564.74,
+      "score": 0.4537,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 125,
+      "image_id": 98,
+      "category_id": 4,
+      "bbox": [
+        77.68,
+        133.1,
+        1114.54,
+        653.51
+      ],
+      "area": 728363.04,
+      "score": 0.3959,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 126,
+      "image_id": 99,
+      "category_id": 4,
+      "bbox": [
+        395.03,
+        422.21,
+        430.91,
+        331.33
+      ],
+      "area": 142773.41,
+      "score": 0.3761,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 127,
+      "image_id": 100,
+      "category_id": 4,
+      "bbox": [
+        120.28,
+        338.43,
+        1135.66,
+        439.73
+      ],
+      "area": 499383.77,
+      "score": 0.5526,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 128,
+      "image_id": 101,
+      "category_id": 4,
+      "bbox": [
+        39.71,
+        59.19,
+        1223.15,
+        727.61
+      ],
+      "area": 889976.17,
+      "score": 0.5179,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 129,
+      "image_id": 102,
+      "category_id": 4,
+      "bbox": [
+        66.1,
+        157.15,
+        1084.39,
+        775.77
+      ],
+      "area": 841237.23,
+      "score": 0.4608,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 130,
+      "image_id": 103,
+      "category_id": 4,
+      "bbox": [
+        133.89,
+        236.86,
+        1084.11,
+        579.91
+      ],
+      "area": 628686.23,
+      "score": 0.5603,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 131,
+      "image_id": 104,
+      "category_id": 4,
+      "bbox": [
+        132.29,
+        189.38,
+        999.38,
+        620.77
+      ],
+      "area": 620385.12,
+      "score": 0.4156,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 132,
+      "image_id": 105,
+      "category_id": 4,
+      "bbox": [
+        610.31,
+        394.0,
+        503.62,
+        235.22
+      ],
+      "area": 118461.5,
+      "score": 0.4241,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 133,
+      "image_id": 105,
+      "category_id": 4,
+      "bbox": [
+        161.9,
+        564.28,
+        529.25,
+        130.53
+      ],
+      "area": 69083.0,
+      "score": 0.403,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 134,
+      "image_id": 106,
+      "category_id": 4,
+      "bbox": [
+        141.83,
+        35.29,
+        1015.68,
+        817.97
+      ],
+      "area": 830795.77,
+      "score": 0.486,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 135,
+      "image_id": 107,
+      "category_id": 4,
+      "bbox": [
+        50.41,
+        64.67,
+        1171.73,
+        585.95
+      ],
+      "area": 686575.19,
+      "score": 0.6376,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 136,
+      "image_id": 108,
+      "category_id": 4,
+      "bbox": [
+        101.57,
+        31.54,
+        1070.19,
+        656.94
+      ],
+      "area": 703050.62,
+      "score": 0.5994,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 137,
+      "image_id": 109,
+      "category_id": 4,
+      "bbox": [
+        95.35,
+        184.9,
+        1032.52,
+        458.48
+      ],
+      "area": 473389.77,
+      "score": 0.4954,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 138,
+      "image_id": 110,
+      "category_id": 4,
+      "bbox": [
+        64.76,
+        22.36,
+        1167.8,
+        889.58
+      ],
+      "area": 1038851.52,
+      "score": 0.5082,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 139,
+      "image_id": 111,
+      "category_id": 4,
+      "bbox": [
+        27.65,
+        147.86,
+        672.99,
+        429.17
+      ],
+      "area": 288827.12,
+      "score": 0.3878,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 140,
+      "image_id": 112,
+      "category_id": 4,
+      "bbox": [
+        114.57,
+        4.67,
+        1054.81,
+        861.06
+      ],
+      "area": 908254.7,
+      "score": 0.5273,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 141,
+      "image_id": 112,
+      "category_id": 4,
+      "bbox": [
+        0.58,
+        301.23,
+        269.63,
+        439.97
+      ],
+      "area": 118629.11,
+      "score": 0.3573,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 142,
+      "image_id": 113,
+      "category_id": 4,
+      "bbox": [
+        2.58,
+        147.11,
+        1217.6,
+        665.81
+      ],
+      "area": 810690.26,
+      "score": 0.4028,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 143,
+      "image_id": 114,
+      "category_id": 4,
+      "bbox": [
+        1.03,
+        59.74,
+        770.8,
+        447.99
+      ],
+      "area": 345310.69,
+      "score": 0.4355,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 144,
+      "image_id": 115,
+      "category_id": 1,
+      "bbox": [
+        155.11,
+        168.58,
+        1053.16,
+        643.6
+      ],
+      "area": 677813.78,
+      "score": 0.9537,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 145,
+      "image_id": 116,
+      "category_id": 1,
+      "bbox": [
+        674.05,
+        526.48,
+        418.72,
+        222.54
+      ],
+      "area": 93181.95,
+      "score": 0.4103,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 146,
+      "image_id": 116,
+      "category_id": 1,
+      "bbox": [
+        81.79,
+        53.31,
+        1010.83,
+        700.92
+      ],
+      "area": 708510.96,
+      "score": 0.3544,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 147,
+      "image_id": 117,
+      "category_id": 1,
+      "bbox": [
+        127.95,
+        160.08,
+        1045.88,
+        560.12
+      ],
+      "area": 585818.31,
+      "score": 0.957,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 148,
+      "image_id": 118,
+      "category_id": 1,
+      "bbox": [
+        169.72,
+        255.44,
+        979.64,
+        587.19
+      ],
+      "area": 575234.81,
+      "score": 0.966,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 149,
+      "image_id": 119,
+      "category_id": 1,
+      "bbox": [
+        362.02,
+        157.14,
+        886.96,
+        372.83
+      ],
+      "area": 330685.3,
+      "score": 0.7971,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 150,
+      "image_id": 120,
+      "category_id": 1,
+      "bbox": [
+        96.65,
+        172.34,
+        1087.76,
+        592.64
+      ],
+      "area": 644650.09,
+      "score": 0.3854,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 151,
+      "image_id": 121,
+      "category_id": 1,
+      "bbox": [
+        189.77,
+        140.54,
+        815.25,
+        1601.7
+      ],
+      "area": 1305785.93,
+      "score": 0.9412,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 152,
+      "image_id": 122,
+      "category_id": 1,
+      "bbox": [
+        206.81,
+        178.84,
+        989.1,
+        669.92
+      ],
+      "area": 662617.87,
+      "score": 0.4504,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 153,
+      "image_id": 123,
+      "category_id": 1,
+      "bbox": [
+        212.46,
+        294.12,
+        980.68,
+        344.73
+      ],
+      "area": 338069.82,
+      "score": 0.8782,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 154,
+      "image_id": 124,
+      "category_id": 1,
+      "bbox": [
+        135.18,
+        279.74,
+        1043.11,
+        581.17
+      ],
+      "area": 606224.24,
+      "score": 0.9527,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 155,
+      "image_id": 125,
+      "category_id": 1,
+      "bbox": [
+        438.79,
+        374.86,
+        532.93,
+        322.4
+      ],
+      "area": 171816.63,
+      "score": 0.5115,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 156,
+      "image_id": 125,
+      "category_id": 1,
+      "bbox": [
+        140.57,
+        46.5,
+        833.55,
+        648.79
+      ],
+      "area": 540798.9,
+      "score": 0.4424,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 157,
+      "image_id": 125,
+      "category_id": 1,
+      "bbox": [
+        153.46,
+        47.78,
+        663.05,
+        387.96
+      ],
+      "area": 257236.88,
+      "score": 0.3201,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 158,
+      "image_id": 126,
+      "category_id": 1,
+      "bbox": [
+        88.6,
+        0.64,
+        1040.8,
+        813.55
+      ],
+      "area": 846742.84,
+      "score": 0.8837,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 159,
+      "image_id": 127,
+      "category_id": 1,
+      "bbox": [
+        89.19,
+        70.39,
+        1056.63,
+        735.41
+      ],
+      "area": 777056.27,
+      "score": 0.9517,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 160,
+      "image_id": 128,
+      "category_id": 1,
+      "bbox": [
+        6.26,
+        46.64,
+        1164.34,
+        781.83
+      ],
+      "area": 910315.94,
+      "score": 0.9204,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 161,
+      "image_id": 129,
+      "category_id": 1,
+      "bbox": [
+        543.51,
+        420.22,
+        218.29,
+        129.06
+      ],
+      "area": 28172.51,
+      "score": 0.4783,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 162,
+      "image_id": 130,
+      "category_id": 1,
+      "bbox": [
+        293.36,
+        181.78,
+        578.08,
+        575.67
+      ],
+      "area": 332783.31,
+      "score": 0.9541,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 163,
+      "image_id": 131,
+      "category_id": 1,
+      "bbox": [
+        523.76,
+        0.78,
+        753.15,
+        772.5
+      ],
+      "area": 581808.38,
+      "score": 0.9187,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 164,
+      "image_id": 132,
+      "category_id": 1,
+      "bbox": [
+        99.39,
+        14.77,
+        1101.3,
+        806.37
+      ],
+      "area": 888055.28,
+      "score": 0.9281,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 165,
+      "image_id": 133,
+      "category_id": 1,
+      "bbox": [
+        273.49,
+        120.51,
+        1002.22,
+        1296.32
+      ],
+      "area": 1299197.83,
+      "score": 0.8606,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 166,
+      "image_id": 134,
+      "category_id": 1,
+      "bbox": [
+        139.4,
+        0.29,
+        1070.38,
+        765.15
+      ],
+      "area": 819001.26,
+      "score": 0.8881,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 167,
+      "image_id": 135,
+      "category_id": 1,
+      "bbox": [
+        248.83,
+        175.23,
+        568.61,
+        872.92
+      ],
+      "area": 496351.04,
+      "score": 0.9273,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 168,
+      "image_id": 136,
+      "category_id": 1,
+      "bbox": [
+        420.99,
+        191.29,
+        718.38,
+        259.91
+      ],
+      "area": 186714.15,
+      "score": 0.4249,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 169,
+      "image_id": 137,
+      "category_id": 1,
+      "bbox": [
+        1.45,
+        1.15,
+        1277.27,
+        1702.9
+      ],
+      "area": 2175063.08,
+      "score": 0.8506,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 170,
+      "image_id": 138,
+      "category_id": 1,
+      "bbox": [
+        38.77,
+        177.83,
+        1147.17,
+        872.89
+      ],
+      "area": 1001353.22,
+      "score": 0.8724,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 171,
+      "image_id": 139,
+      "category_id": 1,
+      "bbox": [
+        180.95,
+        59.24,
+        532.2,
+        419.24
+      ],
+      "area": 223119.53,
+      "score": 0.5995,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 172,
+      "image_id": 140,
+      "category_id": 1,
+      "bbox": [
+        651.05,
+        394.68,
+        318.99,
+        211.72
+      ],
+      "area": 67536.56,
+      "score": 0.7304,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 173,
+      "image_id": 140,
+      "category_id": 1,
+      "bbox": [
+        79.15,
+        383.0,
+        593.43,
+        235.13
+      ],
+      "area": 139533.2,
+      "score": 0.4423,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 174,
+      "image_id": 141,
+      "category_id": 1,
+      "bbox": [
+        142.97,
+        64.97,
+        950.92,
+        1606.03
+      ],
+      "area": 1527206.05,
+      "score": 0.8738,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 175,
+      "image_id": 142,
+      "category_id": 1,
+      "bbox": [
+        2.57,
+        1.17,
+        1273.32,
+        771.57
+      ],
+      "area": 982455.51,
+      "score": 0.8651,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 176,
+      "image_id": 143,
+      "category_id": 1,
+      "bbox": [
+        65.86,
+        147.28,
+        1167.51,
+        578.39
+      ],
+      "area": 675276.11,
+      "score": 0.7076,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 177,
+      "image_id": 144,
+      "category_id": 1,
+      "bbox": [
+        289.2,
+        4.61,
+        616.66,
+        714.6
+      ],
+      "area": 440665.24,
+      "score": 0.4814,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 178,
+      "image_id": 145,
+      "category_id": 1,
+      "bbox": [
+        499.23,
+        464.86,
+        288.59,
+        248.54
+      ],
+      "area": 71726.16,
+      "score": 0.8392,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 179,
+      "image_id": 145,
+      "category_id": 1,
+      "bbox": [
+        1193.24,
+        202.69,
+        86.1,
+        344.05
+      ],
+      "area": 29622.7,
+      "score": 0.4476,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 180,
+      "image_id": 146,
+      "category_id": 1,
+      "bbox": [
+        514.85,
+        290.87,
+        700.75,
+        326.18
+      ],
+      "area": 228570.64,
+      "score": 0.4283,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 181,
+      "image_id": 146,
+      "category_id": 1,
+      "bbox": [
+        859.06,
+        411.02,
+        357.48,
+        206.78
+      ],
+      "area": 73919.71,
+      "score": 0.4082,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 182,
+      "image_id": 147,
+      "category_id": 1,
+      "bbox": [
+        68.15,
+        39.16,
+        1091.28,
+        752.6
+      ],
+      "area": 821297.33,
+      "score": 0.4838,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 183,
+      "image_id": 148,
+      "category_id": 1,
+      "bbox": [
+        127.18,
+        33.22,
+        917.31,
+        796.98
+      ],
+      "area": 731077.72,
+      "score": 0.905,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 184,
+      "image_id": 149,
+      "category_id": 1,
+      "bbox": [
+        107.7,
+        57.35,
+        938.97,
+        593.48
+      ],
+      "area": 557259.92,
+      "score": 0.8672,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 185,
+      "image_id": 150,
+      "category_id": 1,
+      "bbox": [
+        214.55,
+        254.01,
+        670.16,
+        1100.74
+      ],
+      "area": 737671.92,
+      "score": 0.7537,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 186,
+      "image_id": 151,
+      "category_id": 1,
+      "bbox": [
+        488.81,
+        151.51,
+        463.32,
+        256.06
+      ],
+      "area": 118637.72,
+      "score": 0.9541,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 187,
+      "image_id": 152,
+      "category_id": 1,
+      "bbox": [
+        253.27,
+        206.04,
+        514.5,
+        424.99
+      ],
+      "area": 218657.36,
+      "score": 0.9716,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 188,
+      "image_id": 153,
+      "category_id": 1,
+      "bbox": [
+        219.27,
+        84.1,
+        875.94,
+        515.04
+      ],
+      "area": 451144.14,
+      "score": 0.9448,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 189,
+      "image_id": 154,
+      "category_id": 1,
+      "bbox": [
+        189.6,
+        0.64,
+        764.81,
+        762.6
+      ],
+      "area": 583244.11,
+      "score": 0.9133,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 190,
+      "image_id": 155,
+      "category_id": 1,
+      "bbox": [
+        0.41,
+        59.73,
+        1249.29,
+        898.8
+      ],
+      "area": 1122861.85,
+      "score": 0.8838,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 191,
+      "image_id": 156,
+      "category_id": 1,
+      "bbox": [
+        119.98,
+        87.06,
+        1054.64,
+        685.61
+      ],
+      "area": 723071.73,
+      "score": 0.9547,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 192,
+      "image_id": 157,
+      "category_id": 1,
+      "bbox": [
+        324.31,
+        15.44,
+        707.28,
+        750.65
+      ],
+      "area": 530919.73,
+      "score": 0.5483,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 193,
+      "image_id": 158,
+      "category_id": 1,
+      "bbox": [
+        661.14,
+        612.67,
+        572.7,
+        406.23
+      ],
+      "area": 232647.92,
+      "score": 0.9657,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 194,
+      "image_id": 159,
+      "category_id": 1,
+      "bbox": [
+        589.5,
+        375.25,
+        148.08,
+        207.0
+      ],
+      "area": 30652.56,
+      "score": 0.9411,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 195,
+      "image_id": 160,
+      "category_id": 1,
+      "bbox": [
+        201.37,
+        19.73,
+        485.61,
+        883.58
+      ],
+      "area": 429075.28,
+      "score": 0.3847,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 196,
+      "image_id": 161,
+      "category_id": 1,
+      "bbox": [
+        184.71,
+        84.91,
+        982.02,
+        534.03
+      ],
+      "area": 524428.14,
+      "score": 0.9493,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 197,
+      "image_id": 162,
+      "category_id": 1,
+      "bbox": [
+        605.43,
+        154.19,
+        672.84,
+        643.41
+      ],
+      "area": 432911.98,
+      "score": 0.8655,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 198,
+      "image_id": 162,
+      "category_id": 1,
+      "bbox": [
+        2.19,
+        458.63,
+        259.65,
+        212.17
+      ],
+      "area": 55089.94,
+      "score": 0.3794,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 199,
+      "image_id": 163,
+      "category_id": 1,
+      "bbox": [
+        110.79,
+        22.12,
+        1046.72,
+        678.46
+      ],
+      "area": 710157.65,
+      "score": 0.9454,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 200,
+      "image_id": 164,
+      "category_id": 1,
+      "bbox": [
+        37.82,
+        3.32,
+        1178.39,
+        888.55
+      ],
+      "area": 1047058.43,
+      "score": 0.9431,
+      "iscrowd": 0,
+      "segmentation": []
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "excavator",
+      "supercategory": "construction_machine"
+    },
+    {
+      "id": 2,
+      "name": "bulldozer",
+      "supercategory": "construction_machine"
+    },
+    {
+      "id": 3,
+      "name": "crane",
+      "supercategory": "construction_machine"
+    },
+    {
+      "id": 4,
+      "name": "dump truck",
+      "supercategory": "construction_machine"
+    }
+  ]
+}
