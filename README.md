@@ -1,5 +1,11 @@
 # Machinery Vision Auditor
 
+**Built by Gaurav Sindhi** · B.Tech AI & ML (2026)
+
+[gaurav.sindhi2703@gmail.com](mailto:gaurav.sindhi2703@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gaurav-sindhi-bb085b257) · [GitHub](https://github.com/Gaurav-Sindhi)
+
+---
+
 An end-to-end pipeline that builds a labelled dataset of **construction machinery** from the web, trains a custom CNN on it from scratch, and audits both the data and the training run with an LLM agent that uses retrieval (RAG) and tool calling.
 
 **Classes:** `excavator`, `bulldozer`, `crane`, `dump truck`
