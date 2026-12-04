@@ -1,0 +1,101 @@
+{
+  "best_epoch": 24,
+  "best_val_loss": 2.3866,
+  "epochs_run": 32,
+  "stopped_early": true,
+  "best_epoch_metrics": {
+    "epoch": 24,
+    "lr": 0.00025,
+    "seconds": 27.8,
+    "train": {
+      "loss": 1.4246,
+      "cls": 0.613,
+      "l1": 0.0417,
+      "giou": 0.3015,
+      "accuracy": 0.9091,
+      "iou": 0.7061,
+      "hit50": 0.7652
+    },
+    "val": {
+      "loss": 2.3866,
+      "cls": 1.2384,
+      "l1": 0.0678,
+      "giou": 0.4046,
+      "accuracy": 0.5938,
+      "iou": 0.6159,
+      "hit50": 0.375
+    },
+    "best_so_far": true
+  },
+  "per_class": {
+    "excavator": {
+      "val_images": 10,
+      "train_images": 40,
+      "accuracy": 0.6,
+      "mean_iou": 0.604
+    },
+    "bulldozer": {
+      "val_images": 7,
+      "train_images": 29,
+      "accuracy": 0.2857,
+      "mean_iou": 0.6566
+    },
+    "crane": {
+      "val_images": 6,
+      "train_images": 26,
+      "accuracy": 0.8333,
+      "mean_iou": 0.5769
+    },
+    "dump truck": {
+      "val_images": 9,
+      "train_images": 37,
+      "accuracy": 0.6667,
+      "mean_iou": 0.6235
+    }
+  },
+  "confusion_matrix": {
+    "rows_true_cols_pred": [
+      "excavator",
+      "bulldozer",
+      "crane",
+      "dump truck"
+    ],
+    "values": [
+      [
+        6,
+        3,
+        0,
+        1
+      ],
+      [
+        2,
+        2,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        5,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        6
+      ]
+    ]
+  },
+  "settings": {
+    "data_dir": "data",
+    "out_dir": "outputs",
+    "epochs": 40,
+    "batch_size": 16,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 8,
+    "seed": 42,
+    "device": "auto"
+  }
+}
